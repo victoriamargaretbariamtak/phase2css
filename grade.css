@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3EEFA;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4B267D;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: #673AB7;
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #E1BEE7;
+}
+
+main {
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #D8B4FE;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #4B267D;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+main p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+th {
+    background-color: #4B267D;
+    color: white;
+    padding: 18px;
+    font-size: 16px;
+}
+td {
+    padding: 18px;
+    border: 1px solid #E0D5EF;
+    font-size: 15px;
+}
+
+tr:nth-child(even) {
+    background-color: #F3EEFA;
+}
+
+tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+tr:hover {
+    background-color: #E5D5F7;
+    transition: 0.3s;
+}
+footer {
+    background-color: #4B267D;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+@media (max-width: 650px) {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        margin: 20px 10px;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 550px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
